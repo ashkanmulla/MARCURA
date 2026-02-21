@@ -1,3 +1,52 @@
+# MARCURA - Port Tariff Calculator
+
+AI-powered Transnet port dues calculator built with FastAPI + React.
+
+## Features
+- PDF import (Tariff Book)
+- Vessel profile input
+- Calculate: Light, Port, Towage, VTS, Pilotage, Running Lines dues
+- Durban validation (ground truth comparison)
+
+## Local Setup
+
+### Backend
+```bash
+cd /Users/askan.mulla/Documents/marcura
+python3 -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+uvicorn app.main:app --reload --host 0.0.0.0 --port 3000
+```
+
+### Frontend
+```bash
+cd ui
+npm install
+npm run dev
+```
+
+Open: `http://localhost:5173`
+
+## Deploy on Vercel
+1. Push to GitHub
+2. Import repo in Vercel
+3. Framework Preset: Other
+4. Build Command: `cd ui && npm install && npm run build`
+5. Output Directory: `ui/dist`
+6. Install Command: `pip install -r requirements.txt`
+
+## Test Cases
+- SUDESTADA (GT 51,300) — Validation baseline
+- ATLANTIC BREEZE (GT 46,500) — Bulk carrier
+- OCEAN VENTURE (GT 56,000) — Container vessel
+- SOUTHERN STAR (GT 62,000) — Tanker
+
+## Author
+Askan Mulla
+
+---
+
 # Port Tariff Calculator — TNPA Dues Computation System
 
 > RAG + LLM pipeline for automated South African port due calculations.  
