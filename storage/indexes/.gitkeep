@@ -1,0 +1,3 @@
+# FAISS vector indexes stored here (auto-created on /import)
+# Each imported PDF gets its own subdirectory named by SHA-256 hash prefix
+# Files: faiss.index, chunks.json, meta.pkl

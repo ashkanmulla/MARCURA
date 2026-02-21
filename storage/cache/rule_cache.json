@@ -1,0 +1,632 @@
+{
+  "e210be8a9977e384c62670a17c46b0fe": {
+    "rule_id": "e210be8a9977e384c62670a17c46b0fe",
+    "name": "Light Dues::Durban",
+    "raw_text": "",
+    "page_numbers": [],
+    "parsed_schema": {
+      "due_name": "Light Dues",
+      "basis": "gross_tonnage",
+      "billing_unit": "per_100_tons",
+      "rate_tables": [
+        {
+          "port": null,
+          "min_tonnage": null,
+          "max_tonnage": null,
+          "base_fee": 14.0,
+          "incremental_rate": 15.0,
+          "incremental_unit": 100.0,
+          "minimum_fee": null,
+          "maximum_fee": null
+        }
+      ],
+      "flat_rate": null,
+      "flat_unit": null,
+      "conditions": [],
+      "surcharges": [],
+      "reductions": [],
+      "exemptions": [],
+      "min_fee": null,
+      "max_fee": null,
+      "vat_applicable": true,
+      "port_specific": false,
+      "applicable_ports": [],
+      "currency": "ZAR",
+      "confidence": 0.3,
+      "source_citations": [
+        {
+          "page": 14,
+          "section": "4.3.2",
+          "quote": "4.3.2.1 Vessel fire protection duties \u2014 fire fighter per hour or part thereof..\u2026\u2026\u2026\u2026...350.30 4.3.2.1.1 At the port of Durban \u2014 fire fighter (including security) per hour\u2026\u2026.......594.46 4.3.2.2 Cargo f",
+          "confidence": 0.632
+        },
+        {
+          "page": 1,
+          "section": null,
+          "quote": "Tariff Book TRANSNET NATIONAL PORTS AUTHORITY April 2024 to March 2025 PORT TARIFFS Twenty Third Edition 1 April 2024 Issued by: Transnet National Ports Authority N2 Neptune Road, Off Klub Road, Port",
+          "confidence": 0.625
+        },
+        {
+          "page": 8,
+          "section": "0.50",
+          "quote": "[TABLE from section 0.50] | VESSEL TONNAGE | MAXIMUM NUMBER OF CRAFT | | --- | --- | | Up to 2 000 | 0.50 | | 2 000\u201410 000 | 1 | | 10 001\u201450 000 | 2 | | 50 001\u2014100 000 | 3 | | 100 000 plus | 4 |",
+          "confidence": 0.6
+        },
+        {
+          "page": 7,
+          "section": "3.5",
+          "quote": "[TABLE from section 3.5] | Ports | Richards Bay | Durban | Port Elizabeth / Ngqura | Cape Town | Sal- danha | Other | | --- | --- | --- | --- | --- | --- | --- | | Per Service (normal entering or leav",
+          "confidence": 0.598
+        },
+        {
+          "page": 18,
+          "section": "6.6.1",
+          "quote": "Vessels from 10 001 up to 20 000 tons\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026..8 635.78 Vessels from 20 001 up to 50 000 tons\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026..\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026.12 953.72 The following fees which include cranage and salt wat",
+          "confidence": 0.589
+        }
+      ],
+      "notes": "Regex fallback \u2014 LLM unavailable. Results may be inaccurate.",
+      "multiplier_field": null,
+      "default_multiplier": 1
+    },
+    "confidence": 0.3,
+    "citations": [
+      {
+        "page": 14,
+        "section": "4.3.2",
+        "quote": "4.3.2.1 Vessel fire protection duties \u2014 fire fighter per hour or part thereof..\u2026\u2026\u2026\u2026...350.30 4.3.2.1.1 At the port of Durban \u2014 fire fighter (including security) per hour\u2026\u2026.......594.46 4.3.2.2 Cargo f",
+        "confidence": 0.632
+      },
+      {
+        "page": 1,
+        "section": null,
+        "quote": "Tariff Book TRANSNET NATIONAL PORTS AUTHORITY April 2024 to March 2025 PORT TARIFFS Twenty Third Edition 1 April 2024 Issued by: Transnet National Ports Authority N2 Neptune Road, Off Klub Road, Port",
+        "confidence": 0.625
+      },
+      {
+        "page": 8,
+        "section": "0.50",
+        "quote": "[TABLE from section 0.50] | VESSEL TONNAGE | MAXIMUM NUMBER OF CRAFT | | --- | --- | | Up to 2 000 | 0.50 | | 2 000\u201410 000 | 1 | | 10 001\u201450 000 | 2 | | 50 001\u2014100 000 | 3 | | 100 000 plus | 4 |",
+        "confidence": 0.6
+      },
+      {
+        "page": 7,
+        "section": "3.5",
+        "quote": "[TABLE from section 3.5] | Ports | Richards Bay | Durban | Port Elizabeth / Ngqura | Cape Town | Sal- danha | Other | | --- | --- | --- | --- | --- | --- | --- | | Per Service (normal entering or leav",
+        "confidence": 0.598
+      },
+      {
+        "page": 18,
+        "section": "6.6.1",
+        "quote": "Vessels from 10 001 up to 20 000 tons\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026..8 635.78 Vessels from 20 001 up to 50 000 tons\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026..\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026.12 953.72 The following fees which include cranage and salt wat",
+        "confidence": 0.589
+      }
+    ],
+    "last_updated": "2026-02-21T16:07:14.441011"
+  },
+  "aa158e2ab3a5d8a7ba5cbfb1e698948a": {
+    "rule_id": "aa158e2ab3a5d8a7ba5cbfb1e698948a",
+    "name": "VTS Dues::Durban",
+    "raw_text": "",
+    "page_numbers": [],
+    "parsed_schema": {
+      "due_name": "VTS Dues",
+      "basis": "gross_tonnage",
+      "billing_unit": "per_100_tons",
+      "rate_tables": [
+        {
+          "port": null,
+          "min_tonnage": null,
+          "max_tonnage": null,
+          "base_fee": 2.0,
+          "incremental_rate": 202.0,
+          "incremental_unit": 100.0,
+          "minimum_fee": null,
+          "maximum_fee": null
+        }
+      ],
+      "flat_rate": null,
+      "flat_unit": null,
+      "conditions": [],
+      "surcharges": [],
+      "reductions": [],
+      "exemptions": [],
+      "min_fee": null,
+      "max_fee": null,
+      "vat_applicable": true,
+      "port_specific": false,
+      "applicable_ports": [],
+      "currency": "ZAR",
+      "confidence": 0.3,
+      "source_citations": [
+        {
+          "page": 1,
+          "section": null,
+          "quote": "Tariff Book TRANSNET NATIONAL PORTS AUTHORITY April 2024 to March 2025 PORT TARIFFS Twenty Third Edition 1 April 2024 Issued by: Transnet National Ports Authority N2 Neptune Road, Off Klub Road, Port",
+          "confidence": 0.647
+        },
+        {
+          "page": 9,
+          "section": "0.50",
+          "quote": "Tariffs subject to VAT at 15%: Tariffs in South African Rand Tariffs subject to VAT at 15%: Tariffs in South African Rand At the Port of Saldanha Fees for launch per hour or part thereof All Ports, La",
+          "confidence": 0.623
+        },
+        {
+          "page": 6,
+          "section": "SECTION 2",
+          "quote": "MARINE SERVICES VESSEL TRAFFIC SERVICES (VTS) 3.1 GENERAL TERMS AND CONDITIONS \u201cOrdinary Working Hours\u201d",
+          "confidence": 0.602
+        },
+        {
+          "page": 27,
+          "section": "8.4",
+          "quote": "Customer Service Centre Port of Durban Bayvue Centre Port Admin Building Port of Richards Bay Port of Port Elizabeth 1. Cargo dues orders amended within seven (7) days from the date of submission (inc",
+          "confidence": 0.594
+        },
+        {
+          "page": 2,
+          "section": "3.7",
+          "quote": "ated fees 47 vices 7.9 Cargo conveyed by vessels 47",
+          "confidence": 0.591
+        }
+      ],
+      "notes": "Regex fallback \u2014 LLM unavailable. Results may be inaccurate.",
+      "multiplier_field": null,
+      "default_multiplier": 1
+    },
+    "confidence": 0.3,
+    "citations": [
+      {
+        "page": 1,
+        "section": null,
+        "quote": "Tariff Book TRANSNET NATIONAL PORTS AUTHORITY April 2024 to March 2025 PORT TARIFFS Twenty Third Edition 1 April 2024 Issued by: Transnet National Ports Authority N2 Neptune Road, Off Klub Road, Port",
+        "confidence": 0.647
+      },
+      {
+        "page": 9,
+        "section": "0.50",
+        "quote": "Tariffs subject to VAT at 15%: Tariffs in South African Rand Tariffs subject to VAT at 15%: Tariffs in South African Rand At the Port of Saldanha Fees for launch per hour or part thereof All Ports, La",
+        "confidence": 0.623
+      },
+      {
+        "page": 6,
+        "section": "SECTION 2",
+        "quote": "MARINE SERVICES VESSEL TRAFFIC SERVICES (VTS) 3.1 GENERAL TERMS AND CONDITIONS \u201cOrdinary Working Hours\u201d",
+        "confidence": 0.602
+      },
+      {
+        "page": 27,
+        "section": "8.4",
+        "quote": "Customer Service Centre Port of Durban Bayvue Centre Port Admin Building Port of Richards Bay Port of Port Elizabeth 1. Cargo dues orders amended within seven (7) days from the date of submission (inc",
+        "confidence": 0.594
+      },
+      {
+        "page": 2,
+        "section": "3.7",
+        "quote": "ated fees 47 vices 7.9 Cargo conveyed by vessels 47",
+        "confidence": 0.591
+      }
+    ],
+    "last_updated": "2026-02-21T16:07:14.503705"
+  },
+  "c809d919e8481eeee475eee00e221827": {
+    "rule_id": "c809d919e8481eeee475eee00e221827",
+    "name": "Port Dues::Durban",
+    "raw_text": "",
+    "page_numbers": [],
+    "parsed_schema": {
+      "due_name": "Port Dues",
+      "basis": "gross_tonnage",
+      "billing_unit": "per_100_tons",
+      "rate_tables": [
+        {
+          "port": null,
+          "min_tonnage": null,
+          "max_tonnage": null,
+          "base_fee": 2.0,
+          "incremental_rate": 202.0,
+          "incremental_unit": 100.0,
+          "minimum_fee": null,
+          "maximum_fee": null
+        }
+      ],
+      "flat_rate": null,
+      "flat_unit": null,
+      "conditions": [],
+      "surcharges": [],
+      "reductions": [],
+      "exemptions": [],
+      "min_fee": null,
+      "max_fee": null,
+      "vat_applicable": true,
+      "port_specific": false,
+      "applicable_ports": [],
+      "currency": "ZAR",
+      "confidence": 0.3,
+      "source_citations": [
+        {
+          "page": 1,
+          "section": null,
+          "quote": "Tariff Book TRANSNET NATIONAL PORTS AUTHORITY April 2024 to March 2025 PORT TARIFFS Twenty Third Edition 1 April 2024 Issued by: Transnet National Ports Authority N2 Neptune Road, Off Klub Road, Port",
+          "confidence": 0.671
+        },
+        {
+          "page": 7,
+          "section": "3.5",
+          "quote": "[TABLE from section 3.5] | Ports | Richards Bay | Durban | Port Elizabeth / Ngqura | Cape Town | Sal- danha | Other | | --- | --- | --- | --- | --- | --- | --- | | Per Service (normal entering or leav",
+          "confidence": 0.658
+        },
+        {
+          "page": 14,
+          "section": "4.3.2",
+          "quote": "4.3.2.1 Vessel fire protection duties \u2014 fire fighter per hour or part thereof..\u2026\u2026\u2026\u2026...350.30 4.3.2.1.1 At the port of Durban \u2014 fire fighter (including security) per hour\u2026\u2026.......594.46 4.3.2.2 Cargo f",
+          "confidence": 0.62
+        },
+        {
+          "page": 19,
+          "section": "6.6.4",
+          "quote": "Plus per ton 3.53 1.20 Minimum fees First 24 hour period or Each subsequent 12 60 001 to 80 000 51 494.21 2 5 7 4 7 . 1 2 part thereof: hour period or part Plus per ton 3.53 0.94 thereof Above 80 000",
+          "confidence": 0.598
+        },
+        {
+          "page": 9,
+          "section": "0.50",
+          "quote": "Tariffs subject to VAT at 15%: Tariffs in South African Rand Tariffs subject to VAT at 15%: Tariffs in South African Rand At the Port of Saldanha Fees for launch per hour or part thereof All Ports, La",
+          "confidence": 0.592
+        }
+      ],
+      "notes": "Regex fallback \u2014 LLM unavailable. Results may be inaccurate.",
+      "multiplier_field": null,
+      "default_multiplier": 1
+    },
+    "confidence": 0.3,
+    "citations": [
+      {
+        "page": 1,
+        "section": null,
+        "quote": "Tariff Book TRANSNET NATIONAL PORTS AUTHORITY April 2024 to March 2025 PORT TARIFFS Twenty Third Edition 1 April 2024 Issued by: Transnet National Ports Authority N2 Neptune Road, Off Klub Road, Port",
+        "confidence": 0.671
+      },
+      {
+        "page": 7,
+        "section": "3.5",
+        "quote": "[TABLE from section 3.5] | Ports | Richards Bay | Durban | Port Elizabeth / Ngqura | Cape Town | Sal- danha | Other | | --- | --- | --- | --- | --- | --- | --- | | Per Service (normal entering or leav",
+        "confidence": 0.658
+      },
+      {
+        "page": 14,
+        "section": "4.3.2",
+        "quote": "4.3.2.1 Vessel fire protection duties \u2014 fire fighter per hour or part thereof..\u2026\u2026\u2026\u2026...350.30 4.3.2.1.1 At the port of Durban \u2014 fire fighter (including security) per hour\u2026\u2026.......594.46 4.3.2.2 Cargo f",
+        "confidence": 0.62
+      },
+      {
+        "page": 19,
+        "section": "6.6.4",
+        "quote": "Plus per ton 3.53 1.20 Minimum fees First 24 hour period or Each subsequent 12 60 001 to 80 000 51 494.21 2 5 7 4 7 . 1 2 part thereof: hour period or part Plus per ton 3.53 0.94 thereof Above 80 000",
+        "confidence": 0.598
+      },
+      {
+        "page": 9,
+        "section": "0.50",
+        "quote": "Tariffs subject to VAT at 15%: Tariffs in South African Rand Tariffs subject to VAT at 15%: Tariffs in South African Rand At the Port of Saldanha Fees for launch per hour or part thereof All Ports, La",
+        "confidence": 0.592
+      }
+    ],
+    "last_updated": "2026-02-21T16:07:14.568541"
+  },
+  "a7158badb2bfcc5c40d99686aec8f947": {
+    "rule_id": "a7158badb2bfcc5c40d99686aec8f947",
+    "name": "Towage Dues::Durban",
+    "raw_text": "",
+    "page_numbers": [],
+    "parsed_schema": {
+      "due_name": "Towage Dues",
+      "basis": "gross_tonnage",
+      "billing_unit": "per_100_tons",
+      "rate_tables": [
+        {
+          "port": null,
+          "min_tonnage": null,
+          "max_tonnage": null,
+          "base_fee": 8.0,
+          "incremental_rate": 2000.0,
+          "incremental_unit": 100.0,
+          "minimum_fee": null,
+          "maximum_fee": null
+        }
+      ],
+      "flat_rate": null,
+      "flat_unit": null,
+      "conditions": [],
+      "surcharges": [],
+      "reductions": [],
+      "exemptions": [],
+      "min_fee": null,
+      "max_fee": null,
+      "vat_applicable": true,
+      "port_specific": false,
+      "applicable_ports": [],
+      "currency": "ZAR",
+      "confidence": 0.3,
+      "source_citations": [
+        {
+          "page": 8,
+          "section": "0.50",
+          "quote": "[TABLE from section 0.50] | VESSEL TONNAGE | MAXIMUM NUMBER OF CRAFT | | --- | --- | | Up to 2 000 | 0.50 | | 2 000\u201410 000 | 1 | | 10 001\u201450 000 | 2 | | 50 001\u2014100 000 | 3 | | 100 000 plus | 4 |",
+          "confidence": 0.689
+        },
+        {
+          "page": 6,
+          "section": "2.1.1",
+          "quote": "Fees are not raised for services performed for the convenience of the port. Fees for the use of appliances/equipment and for services not provided for herein are quoted on Payable by: application. Hel",
+          "confidence": 0.673
+        },
+        {
+          "page": 27,
+          "section": "8.4",
+          "quote": "Customer Service Centre Port of Durban Bayvue Centre Port Admin Building Port of Richards Bay Port of Port Elizabeth 1. Cargo dues orders amended within seven (7) days from the date of submission (inc",
+          "confidence": 0.647
+        },
+        {
+          "page": 27,
+          "section": "8.3.3",
+          "quote": "NUE OFFICES The late order fee for late and incomplete or non-submission of manifests/outturns will be The Authority\u2019s Port Revenue Office at the various ports, are located as follows: R1 682.72 per m",
+          "confidence": 0.645
+        },
+        {
+          "page": 1,
+          "section": null,
+          "quote": "Tariff Book TRANSNET NATIONAL PORTS AUTHORITY April 2024 to March 2025 PORT TARIFFS Twenty Third Edition 1 April 2024 Issued by: Transnet National Ports Authority N2 Neptune Road, Off Klub Road, Port",
+          "confidence": 0.642
+        }
+      ],
+      "notes": "Regex fallback \u2014 LLM unavailable. Results may be inaccurate.",
+      "multiplier_field": null,
+      "default_multiplier": 1
+    },
+    "confidence": 0.3,
+    "citations": [
+      {
+        "page": 8,
+        "section": "0.50",
+        "quote": "[TABLE from section 0.50] | VESSEL TONNAGE | MAXIMUM NUMBER OF CRAFT | | --- | --- | | Up to 2 000 | 0.50 | | 2 000\u201410 000 | 1 | | 10 001\u201450 000 | 2 | | 50 001\u2014100 000 | 3 | | 100 000 plus | 4 |",
+        "confidence": 0.689
+      },
+      {
+        "page": 6,
+        "section": "2.1.1",
+        "quote": "Fees are not raised for services performed for the convenience of the port. Fees for the use of appliances/equipment and for services not provided for herein are quoted on Payable by: application. Hel",
+        "confidence": 0.673
+      },
+      {
+        "page": 27,
+        "section": "8.4",
+        "quote": "Customer Service Centre Port of Durban Bayvue Centre Port Admin Building Port of Richards Bay Port of Port Elizabeth 1. Cargo dues orders amended within seven (7) days from the date of submission (inc",
+        "confidence": 0.647
+      },
+      {
+        "page": 27,
+        "section": "8.3.3",
+        "quote": "NUE OFFICES The late order fee for late and incomplete or non-submission of manifests/outturns will be The Authority\u2019s Port Revenue Office at the various ports, are located as follows: R1 682.72 per m",
+        "confidence": 0.645
+      },
+      {
+        "page": 1,
+        "section": null,
+        "quote": "Tariff Book TRANSNET NATIONAL PORTS AUTHORITY April 2024 to March 2025 PORT TARIFFS Twenty Third Edition 1 April 2024 Issued by: Transnet National Ports Authority N2 Neptune Road, Off Klub Road, Port",
+        "confidence": 0.642
+      }
+    ],
+    "last_updated": "2026-02-21T16:07:14.628635"
+  },
+  "30534cfadebfd71bcd08d43a1590f0ae": {
+    "rule_id": "30534cfadebfd71bcd08d43a1590f0ae",
+    "name": "Pilotage Dues::Durban",
+    "raw_text": "",
+    "page_numbers": [],
+    "parsed_schema": {
+      "due_name": "Pilotage Dues",
+      "basis": "gross_tonnage",
+      "billing_unit": "per_100_tons",
+      "rate_tables": [
+        {
+          "port": null,
+          "min_tonnage": null,
+          "max_tonnage": null,
+          "base_fee": 7.0,
+          "incremental_rate": 3.3,
+          "incremental_unit": 100.0,
+          "minimum_fee": null,
+          "maximum_fee": null
+        }
+      ],
+      "flat_rate": null,
+      "flat_unit": null,
+      "conditions": [],
+      "surcharges": [],
+      "reductions": [],
+      "exemptions": [],
+      "min_fee": null,
+      "max_fee": null,
+      "vat_applicable": true,
+      "port_specific": false,
+      "applicable_ports": [],
+      "currency": "ZAR",
+      "confidence": 0.3,
+      "source_citations": [
+        {
+          "page": 7,
+          "section": "3.3",
+          "quote": "the following instance: Pilotage is compulsory at the Ports of Richards Bay, Durban, East London, Ngqura, Port \u2022 If the request for a pilotage service is cancelled at any time within 60 minutes prior",
+          "confidence": 0.684
+        },
+        {
+          "page": 6,
+          "section": "2.1.1",
+          "quote": "Fees are not raised for services performed for the convenience of the port. Fees for the use of appliances/equipment and for services not provided for herein are quoted on Payable by: application. Hel",
+          "confidence": 0.667
+        },
+        {
+          "page": 14,
+          "section": "4.3.2",
+          "quote": "4.3.2.1 Vessel fire protection duties \u2014 fire fighter per hour or part thereof..\u2026\u2026\u2026\u2026...350.30 4.3.2.1.1 At the port of Durban \u2014 fire fighter (including security) per hour\u2026\u2026.......594.46 4.3.2.2 Cargo f",
+          "confidence": 0.633
+        },
+        {
+          "page": 1,
+          "section": null,
+          "quote": "Tariff Book TRANSNET NATIONAL PORTS AUTHORITY April 2024 to March 2025 PORT TARIFFS Twenty Third Edition 1 April 2024 Issued by: Transnet National Ports Authority N2 Neptune Road, Off Klub Road, Port",
+          "confidence": 0.629
+        },
+        {
+          "page": 7,
+          "section": "3.5",
+          "quote": "[TABLE from section 3.5] | Ports | Richards Bay | Durban | Port Elizabeth / Ngqura | Cape Town | Sal- danha | Other | | --- | --- | --- | --- | --- | --- | --- | | Per Service (normal entering or leav",
+          "confidence": 0.614
+        }
+      ],
+      "notes": "Regex fallback \u2014 LLM unavailable. Results may be inaccurate.",
+      "multiplier_field": null,
+      "default_multiplier": 1
+    },
+    "confidence": 0.3,
+    "citations": [
+      {
+        "page": 7,
+        "section": "3.3",
+        "quote": "the following instance: Pilotage is compulsory at the Ports of Richards Bay, Durban, East London, Ngqura, Port \u2022 If the request for a pilotage service is cancelled at any time within 60 minutes prior",
+        "confidence": 0.684
+      },
+      {
+        "page": 6,
+        "section": "2.1.1",
+        "quote": "Fees are not raised for services performed for the convenience of the port. Fees for the use of appliances/equipment and for services not provided for herein are quoted on Payable by: application. Hel",
+        "confidence": 0.667
+      },
+      {
+        "page": 14,
+        "section": "4.3.2",
+        "quote": "4.3.2.1 Vessel fire protection duties \u2014 fire fighter per hour or part thereof..\u2026\u2026\u2026\u2026...350.30 4.3.2.1.1 At the port of Durban \u2014 fire fighter (including security) per hour\u2026\u2026.......594.46 4.3.2.2 Cargo f",
+        "confidence": 0.633
+      },
+      {
+        "page": 1,
+        "section": null,
+        "quote": "Tariff Book TRANSNET NATIONAL PORTS AUTHORITY April 2024 to March 2025 PORT TARIFFS Twenty Third Edition 1 April 2024 Issued by: Transnet National Ports Authority N2 Neptune Road, Off Klub Road, Port",
+        "confidence": 0.629
+      },
+      {
+        "page": 7,
+        "section": "3.5",
+        "quote": "[TABLE from section 3.5] | Ports | Richards Bay | Durban | Port Elizabeth / Ngqura | Cape Town | Sal- danha | Other | | --- | --- | --- | --- | --- | --- | --- | | Per Service (normal entering or leav",
+        "confidence": 0.614
+      }
+    ],
+    "last_updated": "2026-02-21T16:07:14.672829"
+  },
+  "f2bf3cc5fe6a9ec7635228127126d943": {
+    "rule_id": "f2bf3cc5fe6a9ec7635228127126d943",
+    "name": "Running Lines Dues::Durban",
+    "raw_text": "",
+    "page_numbers": [],
+    "parsed_schema": {
+      "due_name": "Running Lines Dues",
+      "basis": "gross_tonnage",
+      "billing_unit": "per_100_tons",
+      "rate_tables": [
+        {
+          "port": null,
+          "min_tonnage": null,
+          "max_tonnage": null,
+          "base_fee": 10.0,
+          "incremental_rate": 3.9,
+          "incremental_unit": 100.0,
+          "minimum_fee": null,
+          "maximum_fee": null
+        }
+      ],
+      "flat_rate": null,
+      "flat_unit": null,
+      "conditions": [],
+      "surcharges": [],
+      "reductions": [],
+      "exemptions": [],
+      "min_fee": null,
+      "max_fee": null,
+      "vat_applicable": true,
+      "port_specific": false,
+      "applicable_ports": [],
+      "currency": "ZAR",
+      "confidence": 0.3,
+      "source_citations": [
+        {
+          "page": 10,
+          "section": "3.9",
+          "quote": "Running of vessels\u2019 lines is where a launch/mooring boat is used to run the vessels\u2019 lines (steel wire lines/mooring ropes) from the ship to the bollard. Running of the vessels\u2019 lines Each per day of",
+          "confidence": 0.721
+        },
+        {
+          "page": 6,
+          "section": "2.1.1",
+          "quote": "Fees are not raised for services performed for the convenience of the port. Fees for the use of appliances/equipment and for services not provided for herein are quoted on Payable by: application. Hel",
+          "confidence": 0.629
+        },
+        {
+          "page": 14,
+          "section": "4.3.2",
+          "quote": "4.3.2.1 Vessel fire protection duties \u2014 fire fighter per hour or part thereof..\u2026\u2026\u2026\u2026...350.30 4.3.2.1.1 At the port of Durban \u2014 fire fighter (including security) per hour\u2026\u2026.......594.46 4.3.2.2 Cargo f",
+          "confidence": 0.604
+        },
+        {
+          "page": 7,
+          "section": "3.5",
+          "quote": "[TABLE from section 3.5] | Ports | Richards Bay | Durban | Port Elizabeth / Ngqura | Cape Town | Sal- danha | Other | | --- | --- | --- | --- | --- | --- | --- | | Per Service (normal entering or leav",
+          "confidence": 0.593
+        },
+        {
+          "page": 1,
+          "section": null,
+          "quote": "Tariff Book TRANSNET NATIONAL PORTS AUTHORITY April 2024 to March 2025 PORT TARIFFS Twenty Third Edition 1 April 2024 Issued by: Transnet National Ports Authority N2 Neptune Road, Off Klub Road, Port",
+          "confidence": 0.592
+        }
+      ],
+      "notes": "Regex fallback \u2014 LLM unavailable. Results may be inaccurate.",
+      "multiplier_field": null,
+      "default_multiplier": 1
+    },
+    "confidence": 0.3,
+    "citations": [
+      {
+        "page": 10,
+        "section": "3.9",
+        "quote": "Running of vessels\u2019 lines is where a launch/mooring boat is used to run the vessels\u2019 lines (steel wire lines/mooring ropes) from the ship to the bollard. Running of the vessels\u2019 lines Each per day of",
+        "confidence": 0.721
+      },
+      {
+        "page": 6,
+        "section": "2.1.1",
+        "quote": "Fees are not raised for services performed for the convenience of the port. Fees for the use of appliances/equipment and for services not provided for herein are quoted on Payable by: application. Hel",
+        "confidence": 0.629
+      },
+      {
+        "page": 14,
+        "section": "4.3.2",
+        "quote": "4.3.2.1 Vessel fire protection duties \u2014 fire fighter per hour or part thereof..\u2026\u2026\u2026\u2026...350.30 4.3.2.1.1 At the port of Durban \u2014 fire fighter (including security) per hour\u2026\u2026.......594.46 4.3.2.2 Cargo f",
+        "confidence": 0.604
+      },
+      {
+        "page": 7,
+        "section": "3.5",
+        "quote": "[TABLE from section 3.5] | Ports | Richards Bay | Durban | Port Elizabeth / Ngqura | Cape Town | Sal- danha | Other | | --- | --- | --- | --- | --- | --- | --- | | Per Service (normal entering or leav",
+        "confidence": 0.593
+      },
+      {
+        "page": 1,
+        "section": null,
+        "quote": "Tariff Book TRANSNET NATIONAL PORTS AUTHORITY April 2024 to March 2025 PORT TARIFFS Twenty Third Edition 1 April 2024 Issued by: Transnet National Ports Authority N2 Neptune Road, Off Klub Road, Port",
+        "confidence": 0.592
+      }
+    ],
+    "last_updated": "2026-02-21T16:07:14.714859"
+  }
+}
